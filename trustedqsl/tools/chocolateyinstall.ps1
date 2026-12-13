@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://www.arrl.org/files/file/LoTW%20Instructions/tqsl-2.8.2.msi'
-$checksum   = '294c12fd5ab937d5bc79f62ae5f36dcc2e5547a21d2a8facd32b385d3361c3db'
+$url        = 'https://www.arrl.org/files/file/LoTW%20Instructions/tqsl-2.8.8.msi'
+$checksum   = '385f15c59389ffdc7465725b32d93329894ce71a3072e55c833c794eb7857fae'
 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
